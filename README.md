@@ -17,7 +17,11 @@
 
 ## 🚀 Featured Projects
 
-### 🔹 [MediTrack - Patient Appointment & Records Portal](Ongoing)
+### 🔹 [MediTrack - Patient Appointment & Records Portal](https://meditrack-patient-appointment-recor.vercel.app/)
+> Next.js · React.js · Node.js · PostgreSQL · AWS S3 · Socket.IO · Nodemailer · Mailgen · Brevo
+- Full-stack healthcare platform with role-based access for Patients, Doctors, and Admins
+- JWT authentication, appointment scheduling, medical record management, real-time messaging, email notifications, and AWS S3 cloud storage
+- Responsive application deployed on Vercel (Frontend) + Render (Backend) with Supabase PostgreSQL
 
 ### 🔹 [SkillShare – Community Learning Platform](https://skillshare-community-platform.vercel.app/)
 > React.js · Node.js · MySQL · Docker · Railway
