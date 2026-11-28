@@ -58,6 +58,3 @@
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:akshaykrish533516@gmail.com)
 
 ---
-
-⚡ *Previously Senior Manager at Tracxn Technologies (7 years) — now building 
-full-stack applications and seeking entry-level developer roles.*
