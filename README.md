@@ -17,6 +17,16 @@
 
 ## 🚀 Featured Projects
 
+### 🔹 [AgroChain – Smart Agriculture Marketplace](https://agrochain-smart-agriculture-marketplace.onrender.com/)
+> React.js · TypeScript · Node.js · Express.js · MongoDB · Redis · Socket.IO · AWS S3 · Stripe · Docker
+- Built a full-stack agricultural marketplace connecting farmers, suppliers, and buyers.
+- Implemented JWT authentication, role-based access control, product management, search and filtering, order processing, and certification management.
+- Integrated Stripe Checkout for payment processing and Socket.IO for real-time notifications.
+- Implemented Redis caching and AWS S3 file storage.
+- Containerized the application using Docker and configured CI/CD with GitHub Actions, GHCR, and Render.
+- Deployed the application on Render with a production-hosted frontend and backend.
+
+
 ### 🔹 [MediTrack - Patient Appointment & Records Portal](https://meditrack-patient-appointment-recor.vercel.app/)
 > Next.js · React.js · Node.js · PostgreSQL · AWS S3 · Socket.IO · Nodemailer · Mailgen · Brevo
 - Full-stack healthcare platform with role-based access for Patients, Doctors, and Admins
