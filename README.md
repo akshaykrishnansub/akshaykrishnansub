@@ -7,11 +7,11 @@
 
 ## 🛠️ Tech Stack
 
-**Frontend:** React.js · Tailwind CSS · Bootstrap · HTML5 · CSS3 · TypeScript · Next.js <br>
-**Backend:** Node.js · Express.js · REST APIs · MVC Architecture<br>
-**Databases:** PostgreSQL · MySQL · MongoDB<br>
-**DevOps:** Docker · Git · GitHub · Railway · Vercel · Render · AWS S3<br>
-**Security:** JWT Authentication · HTTP-only Cookies · bcrypt 
+**Frontend:** React.js · Next.js · TypeScript · JavaScript · Tailwind CSS · Bootstrap · HTML5 · CSS3 <br>
+**Backend:** Node.js · Express.js · REST APIs · MVC Architecture · Socket.IO <br>
+**Databases & Caching:** MongoDB · PostgreSQL · MySQL · Redis · Supabase <br>
+**DevOps:** Docker · Git · GitHub · GitHub Actions · GitHub Container Registry (GHCR) · Render · Railway · Vercel · AWS S3 <br>
+**Authentication & Payments:** JWT · HTTP-only Cookies · bcrypt · Role-Based Access Control (RBAC) · Stripe Checkout
 
 ---
 
